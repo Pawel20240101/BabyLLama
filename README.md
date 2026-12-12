@@ -11,3 +11,7 @@ Attached are the .ipynb files and a link to the repository.
 Attached are the .ipynb files and a link to the repository.
 
 https://huggingface.co/pawelzm
+
+---
+
+👉 **Rozszerzona wersja projektu BabyLLaMA** (trening na CPU / Intel Arc / NVIDIA z automatycznym wyborem urządzenia, eksport do OpenVINO) jest na gałęzi [`babyllama-uni`](https://github.com/Pawel20240101/BabyLLama/tree/babyllama-uni).
