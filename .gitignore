@@ -1,0 +1,24 @@
+# Środowisko (budowane skryptem instaluj_venv_uni.ps1)
+venv_uni/
+constraints_uni.txt
+
+# Modele i wyniki treningu - duże pliki, odtwarzane przez notebooki
+artifacts*/
+model_ov/
+outputs/
+lora_model/
+*.safetensors
+*.bin
+*.gguf
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+rnn_torchviz*
+
+# Dane logowania - nigdy do repozytorium
+.env
+*.token
+.huggingface/

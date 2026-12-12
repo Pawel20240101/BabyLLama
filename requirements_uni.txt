@@ -1,0 +1,27 @@
+# Pakiety venv_uni (poza PyTorch) - wersje sprawdzone 2026-12-12.
+# Nie instaluj tego pliku ręcznie - zrób to skryptem .\instaluj_venv_uni.ps1, który najpierw
+# instaluje dwie wersje PyTorch (CUDA i XPU) i pilnuje, żeby pip ich nie podmienił.
+numpy==2.4.6
+transformers==5.15.1          # optimum-intel 2.4 wymaga transformers < 5.16
+datasets==5.2.0
+tokenizers==0.22.2
+accelerate==1.16.0
+peft==0.22.0
+trl==1.20.0
+safetensors==0.8.0
+huggingface_hub==1.33.0
+matplotlib==3.11.2
+pytest==9.2.0
+# Jupyter
+jupyterlab==4.6.7
+ipykernel==7.4.0
+ipywidgets==8.1.9
+# OpenVINO - eksport i uruchomienie na Arc / NPU
+openvino==2026.5.1
+openvino-genai==2026.5.1.0
+openvino-tokenizers==2026.5.1.0
+optimum==2.3.1
+optimum-intel==2.4.0
+nncf==3.5.0
+# Zależność triton-xpu (PyTorch XPU)
+pyelftools==0.33
